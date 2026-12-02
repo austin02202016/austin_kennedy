@@ -1,5 +1,6 @@
 export const SITE_URL = "https://www.austnkennedy.com"
-export const HEADSHOT_PATH = "/austin-kennedy-sapience-founder.jpg"
+export const HEADSHOT_PATH = "/austin-kennedy.jpg"
+export const HEADSHOT_SIZE = 400
 export const HEADSHOT_URL = `${SITE_URL}${HEADSHOT_PATH}`
 export const HEADSHOT_ALT = "Austin Kennedy, founder of Sapience"
 export const SITE_NAME = "Austin Kennedy"

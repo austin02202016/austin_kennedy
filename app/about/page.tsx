@@ -3,7 +3,7 @@ import type { Metadata } from "next"
 import Image from "next/image"
 import { InnerLayout } from "@/components/inner-layout"
 import { Schema } from "@/components/blog/Schema"
-import { SITE_URL, SITE_DESCRIPTION, COMPANY_URL, HEADSHOT_URL, HEADSHOT_PATH, HEADSHOT_ALT } from "@/lib/constants"
+import { SITE_URL, SITE_DESCRIPTION, COMPANY_URL, HEADSHOT_URL, HEADSHOT_PATH, HEADSHOT_ALT, HEADSHOT_SIZE } from "@/lib/constants"
 
 export const metadata: Metadata = {
   title: "My Story — Austin Kennedy",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
       SITE_DESCRIPTION,
     url: `${SITE_URL}/about`,
     type: "profile",
-    images: [{ url: HEADSHOT_URL, width: 534, height: 534, alt: HEADSHOT_ALT }],
+    images: [{ url: HEADSHOT_URL, width: HEADSHOT_SIZE, height: HEADSHOT_SIZE, alt: HEADSHOT_ALT }],
   },
   twitter: {
     card: "summary",
@@ -49,8 +49,8 @@ export default function AboutPage() {
             contentUrl: HEADSHOT_URL,
             name: HEADSHOT_ALT,
             caption: HEADSHOT_ALT,
-            width: 534,
-            height: 534,
+            width: HEADSHOT_SIZE,
+            height: HEADSHOT_SIZE,
             representativeOfPage: true,
             about: { "@id": `${SITE_URL}/#person` },
           },
@@ -59,8 +59,8 @@ export default function AboutPage() {
       <Image
         src={HEADSHOT_PATH}
         alt={HEADSHOT_ALT}
-        width={534}
-        height={534}
+        width={HEADSHOT_SIZE}
+        height={HEADSHOT_SIZE}
         priority
         className="w-32 h-32 rounded-full object-cover mb-8"
       />
